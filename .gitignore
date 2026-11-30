@@ -1,0 +1,13 @@
+# data is too large for GitHub (>100 MB); download it from the Kaggle competition into data/
+data/
+*.zip
+*.parquet
+submissions/*.csv
+electricity-forecast-colab/
+__pycache__/
+~$*
+*.pyc
+
+# the report is submitted separately on Moodle
+report/
+Energy_Forecasting_Competition_Plan.pdf
