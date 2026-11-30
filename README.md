@@ -6,8 +6,7 @@ averaged over 3 seeds.
 
 ## Files
 - `electricity_forecast.py`: the final pipeline (features, validation, submission)
-- `colab_run.ipynb`: runs the pipeline on Google Colab
-- `src/`: experiments, baselines, the v1 model, and the scripts that make the report figures (output goes to `report/`, which is not in the repo)
+- `src/`: experiments, baselines and the v1 model
 
 ## Run
 Put `timeseries_train.csv` / `timeseries_validation.csv` (or the `.parquet` versions) from the competition into `data/`, then run:

@@ -34,7 +34,8 @@ for t in FOLDS:
     print(f"{name} fold {t}: MAE {res[t]['mae']:.4f} (best {res[t]['best']:.4f} @ {res[t]['best_it']}) "
           f"baseline {res[t]['base']:.4f}  rows {len(Xtr)}  {time.time() - t0:.0f}s", flush=True)
 print(f"{name} MEAN MAE {np.mean([r['mae'] for r in res.values()]):.4f}")
-json.dump(res, open(f"../report/exp_{name}.json", "w"), indent=1)
+import os; os.makedirs("../results", exist_ok=True)
+json.dump(res, open(f"../results/exp_{name}.json", "w"), indent=1)
 if cfg["v2"]:
     import pandas as pd
     imp = pd.Series(m.feature_importance("gain"), Xtr.columns); imp = imp / imp.sum()
